@@ -1,0 +1,10 @@
+        body {
+            margin: 0;
+            overflow: hidden; /* Hide scrollbars as the canvas will fill the screen */
+            background-color: #000000; /* Start with a pure black background */
+        }
+
+        #canvas {
+            display: block; /* Ensures the canvas doesn't have extra space around it */
+        }
+        
